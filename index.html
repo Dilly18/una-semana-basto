@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="theme-color" content="#0d1914">
+<meta name="color-scheme" content="dark light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nana">
+<title>Una semana bastó</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" type="image/png" href="icono-512.png">
+<link rel="preload" href="fuentes/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<link rel="stylesheet" href="estilo.css">
+<script>try{var t=localStorage.getItem("tema");if(t==="dia"||t==="noche")document.documentElement.dataset.tema=t;}catch(e){}</script>
+</head>
+<body class="cerrado">
+
+<div id="portada" class="portada">
+  <div class="portada-marco">
+    <div class="portada-top">
+      <span>Edición única</span>
+      <span>QRO · BCN</span>
+    </div>
+
+    <div class="portada-centro">
+      <div class="semana" aria-label="Del 10 al 17 de febrero de 2021">
+        <span class="hilo" aria-hidden="true"><span></span></span>
+        <ol>
+          <li style="--i:0"><button class="dia-btn" type="button" data-dia="10" aria-label="Día 10 de febrero"><span class="punto"></span><span class="dia">10</span></button></li>
+          <li style="--i:1"><button class="dia-btn" type="button" data-dia="11" aria-label="Día 11 de febrero"><span class="punto"></span><span class="dia">11</span></button></li>
+          <li style="--i:2"><button class="dia-btn" type="button" data-dia="12" aria-label="Día 12 de febrero"><span class="punto"></span><span class="dia">12</span></button></li>
+          <li style="--i:3"><button class="dia-btn" type="button" data-dia="13" aria-label="Día 13 de febrero"><span class="punto"></span><span class="dia">13</span></button></li>
+          <li style="--i:4"><button class="dia-btn" type="button" data-dia="14" aria-label="Día 14 de febrero"><span class="punto"></span><span class="dia">14</span></button></li>
+          <li style="--i:5"><button class="dia-btn" type="button" data-dia="15" aria-label="Día 15 de febrero"><span class="punto"></span><span class="dia">15</span></button></li>
+          <li style="--i:6"><button class="dia-btn" type="button" data-dia="16" aria-label="Día 16 de febrero"><span class="punto"></span><span class="dia">16</span></button></li>
+          <li style="--i:7" class="diecisiete"><button class="dia-btn" type="button" data-dia="17" aria-label="Día 17 de febrero"><span class="punto"></span><span class="dia">17</span></button></li>
+        </ol>
+        <p class="mes" aria-hidden="true">febrero · 2021</p>
+        <p id="semana-eco" class="semana-eco" aria-live="polite"></p>
+      </div>
+
+      <h1 class="portada-titulo">Una semana<br><em>bastó</em></h1>
+      <p class="portada-para">Para Nana</p>
+      <p class="portada-desde">desde el 17 de febrero de 2021</p>
+
+      <div class="portada-acciones">
+        <button class="btn-abrir" type="button"><span>Abrir el libro</span><span class="flecha" aria-hidden="true">→</span></button>
+        <button class="btn-continuar" type="button" hidden></button>
+      </div>
+    </div>
+
+    <div class="portada-pie" aria-hidden="true">
+      <svg viewBox="0 0 96 80" aria-hidden="true">
+  <path d="M29 30 C16 25, 11 32, 16 38 C20 41, 27 39, 30 35 M67 30 C80 25, 85 32, 80 38 C76 41, 69 39, 66 35" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M35 23 C31 17, 29 12, 33 11 C35 15, 38 18, 41 20 M61 23 C65 17, 67 12, 63 11 C61 15, 58 18, 55 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M30 34 C30 21, 38 18, 48 18 C58 18, 66 21, 66 34 C66 43, 64 49, 61 53 L35 53 C32 49, 30 43, 30 34 Z" fill="none" stroke="currentColor" stroke-width="2.6"/>
+  <rect x="27" y="47" width="42" height="23" rx="11.5" fill="none" stroke="currentColor" stroke-width="2.6"/>
+  <circle cx="40" cy="57" r="2.3" fill="currentColor"/><circle cx="56" cy="57" r="2.3" fill="currentColor"/>
+</svg>
+    </div>
+  </div>
+</div>
+
+<header class="barra-lectura">
+  <div class="barra-progreso" aria-hidden="true"><span></span></div>
+  <div class="barra-interior">
+    <button class="barra-btn btn-indice" type="button" aria-label="Abrir el índice" aria-expanded="false" aria-controls="hoja">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h11M4 17h16"/></svg>
+      <span class="etq">Índice</span>
+    </button>
+
+    <button class="barra-centro" type="button" aria-label="Ver capítulos">
+      <span class="barra-seccion">Para ti</span>
+      <span class="barra-folio">DEDICATORIA</span>
+    </button>
+
+    <div class="barra-der">
+      <span class="eq-indicador" aria-label="Música sonando" title="Música sonando"><span></span><span></span><span></span></span>
+      <button class="barra-btn btn-tema" type="button" aria-label="Cambiar entre modo noche y día">
+        <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icono-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="secreto-toast" class="secreto-toast" role="status" aria-live="polite">
+  <span class="dot" aria-hidden="true"></span>
+  <span id="secreto-toast-texto"></span>
+</div>
+
+<div id="lluvia-capa" class="lluvia-capa" aria-hidden="true"></div>
+
+<main id="libro">
+
+  <section id="dedicatoria" class="pliego" data-titulo="Para ti" data-folio="DEDICATORIA">
+    <div class="dedicatoria-envoltura">
+      <article class="carta">
+        <header class="carta-cabeza">
+          <span class="eyebrow">Dedicatoria</span>
+          <span class="fecha">Para Nana</span>
+        </header>
+<p class="saludo revelar">Hola, mami.</p>
+<p class="revelar">Si te soy sincero, te extraño muchísimo. No sé cuándo vayas a volver o cuándo me vayas a hablar. Espero que sea muy pronto, porque te extraño mucho.</p>
+<p class="revelar">Quiero que sepas que aquí estoy. La verdad, te estoy esperando. Y aunque a lo mejor tardes más, al menos me gustaría que me hablaras para saber qué es lo que pasa. Y si es necesario esperarte más, lo haré, pero quiero al menos hablar un poco contigo.</p>
+<p class="revelar">Este libro lo hice con todo el amor y cariño que te mereces. Lo vengo haciendo desde hace unos mesecitos. Te lo planeaba dar en Navidad, con un paquete que te iba a mandar. Ese paquete sigue pendiente, porque primero necesito preguntarte algunas cosas, pero prefiero dártelo ahora, de esta manera, para que puedas ver lo que hemos construido, el amor que te tengo y que todo esto sale de mi corazón.</p>
+<p class="revelar">Te amo con toda mi alma. <mark class="subrayado">Eres completamente el amor de mi vida</mark>. Te amo, te amo muchísimo. Y gracias por existir, porque solo con tu existencia mi mente explota y se convierte en una especie de pensamientos amorosos, empalagosos y de tantas cosas bonitas que te quiero dar y regalar.</p>
+<p class="revelar">Y aunque a lo mejor no soy el mejor hombre, todo el amor que te he dado ha sido de la manera más pura que he podido darte. Tengo mis errores y mis situaciones, y a lo mejor hubo cosas que no nos comunicamos bien, pero siempre has sido el amor de mi vida y nunca te cambiaría por absolutamente nada.</p>
+<p class="revelar">Te he sido fiel durante toda la relación y quiero seguir siéndolo por más de 80 años. Sé que eso es un poco imposible, pero me gustaría.</p>
+<p class="firma revelar">Te amo, mami.</p>
+        <footer class="ex-libris revelar">
+          <button id="ex-libris-btn" class="ex-libris-btn" type="button" aria-label="Tocar el sello Ex libris de Nana">
+            <div class="ex-libris-sello"><svg class="vaquita-svg" viewBox="0 0 96 80" aria-hidden="true">
+  <path d="M29 30 C16 25, 11 32, 16 38 C20 41, 27 39, 30 35" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M67 30 C80 25, 85 32, 80 38 C76 41, 69 39, 66 35" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 23 C31 17, 29 12, 33 11 C35 15, 38 18, 41 20" fill="var(--amarillo)" fill-opacity=".28" stroke="var(--amarillo)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61 23 C65 17, 67 12, 63 11 C61 15, 58 18, 55 20" fill="var(--amarillo)" fill-opacity=".28" stroke="var(--amarillo)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 34 C30 21, 38 18, 48 18 C58 18, 66 21, 66 34 C66 43, 64 49, 61 53 L35 53 C32 49, 30 43, 30 34 Z" fill="var(--hoja)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M31 32 C31 23, 38 19, 46 20 C44 26, 46 31, 41 34 C36 36, 32 35, 31 32 Z" fill="var(--amarillo)" fill-opacity=".42"/>
+  <g class="ojo-normal"><circle cx="39" cy="39" r="2.2" fill="currentColor"/><circle cx="57" cy="39" r="2.2" fill="currentColor"/></g>
+  <g class="ojo-feliz" fill="none" stroke="var(--amarillo)" stroke-width="2" stroke-linecap="round"><path d="M35.5 40 Q39 36 42.5 40"/><path d="M53.5 40 Q57 36 60.5 40"/></g>
+  <rect x="27" y="47" width="42" height="23" rx="11.5" fill="var(--hoja-sutil)" stroke="currentColor" stroke-width="1.8"/>
+  <ellipse cx="40" cy="56" rx="2.5" ry="1.7" transform="rotate(-16 40 56)" fill="var(--amarillo)"/>
+  <ellipse cx="56" cy="56" rx="2.5" ry="1.7" transform="rotate(16 56 56)" fill="var(--amarillo)"/>
+  <path d="M44 63 Q48 66 52 63" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg></div>
+            <span class="ex-libris-texto">Ex libris · Nana</span>
+          </button>
+          <p id="ex-libris-nota" class="ex-libris-nota">Hecho desde hace meses, pensando en ti cada día. — Dilly</p>
+        </footer>
+      </article>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <span class="pag-vacio"></span>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="indice"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">Índice</span></button>
+</nav>
+    </div>
+  </section>
+
+  <section id="indice" class="pliego" data-titulo="Índice" data-folio="CONTENIDO">
+    <div class="indice-envoltura">
+      <header class="indice-cabeza revelar">
+        <span class="eyebrow">Una semana bastó</span>
+        <h2>Índice</h2>
+      </header>
+      <ol class="indice-lista">
+        <li class="revelar">
+          <button type="button" data-ir="cap-1">
+            <span class="num">I</span>
+            <span class="meta-cap">
+              <span class="nombre">Cómo empezó todo</span>
+              <span class="pista">El grupo, el número equivocado y siete días</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="cap-2">
+            <span class="num">II</span>
+            <span class="meta-cap">
+              <span class="nombre">Lo que amo de ti</span>
+              <span class="pista">Tu risa, tu voz, tus ojos y la paz de que existas</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="cap-3">
+            <span class="num">III</span>
+            <span class="meta-cap">
+              <span class="nombre">Nuestros momentos</span>
+              <span class="pista">La piedra en la playa, tus regalos y nuestra casita</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="cap-4">
+            <span class="num">IV</span>
+            <span class="meta-cap">
+              <span class="nombre">Amarnos a distancia</span>
+              <span class="pista">Nueve mil kilómetros y dormirnos en llamada</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="cap-5">
+            <span class="num">V</span>
+            <span class="meta-cap">
+              <span class="nombre">Mis errores</span>
+              <span class="pista">Lo que aprendí, lo que me guardé y lo que quiero mejorar</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="cap-6">
+            <span class="num">VI</span>
+            <span class="meta-cap">
+              <span class="nombre">Nuestras canciones</span>
+              <span class="pista">Lado A y Lado B · la música que suena a nosotros</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="cap-7">
+            <span class="num">VII</span>
+            <span class="meta-cap">
+              <span class="nombre">Lo que viene</span>
+              <span class="pista">Unos tacos, un día normal y conocer tu Barcelona</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+        <li class="revelar">
+          <button type="button" data-ir="ultima">
+            <span class="num">∞</span>
+            <span class="meta-cap">
+              <span class="nombre">Última página</span>
+              <span class="pista">El libro que te prometí desde el inicio</span>
+            </span>
+            <span class="ir-flecha" aria-hidden="true">→</span>
+          </button>
+        </li>
+      </ol>
+      <div class="indice-colofon revelar">
+        <svg viewBox="0 0 96 80" aria-hidden="true">
+  <path d="M29 30 C16 25, 11 32, 16 38 C20 41, 27 39, 30 35 M67 30 C80 25, 85 32, 80 38 C76 41, 69 39, 66 35" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M35 23 C31 17, 29 12, 33 11 C35 15, 38 18, 41 20 M61 23 C65 17, 67 12, 63 11 C61 15, 58 18, 55 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M30 34 C30 21, 38 18, 48 18 C58 18, 66 21, 66 34 C66 43, 64 49, 61 53 L35 53 C32 49, 30 43, 30 34 Z" fill="none" stroke="currentColor" stroke-width="2.6"/>
+  <rect x="27" y="47" width="42" height="23" rx="11.5" fill="none" stroke="currentColor" stroke-width="2.6"/>
+  <circle cx="40" cy="57" r="2.3" fill="currentColor"/><circle cx="56" cy="57" r="2.3" fill="currentColor"/>
+</svg>
+        <span>17 · II · 2021</span>
+      </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="dedicatoria"><span class="pag-dir">← Anterior</span><span class="pag-nombre">Para ti</span></button>
+  <span class="pag-vacio"></span>
+  <button class="pag-btn next" type="button" data-ir="cap-1"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">I · Cómo empezó todo</span></button>
+</nav>
+    </div>
+  </section>
+
+  <section id="cap-1" class="pliego capitulo cap-1" data-titulo="Cómo empezó todo" data-folio="CAPÍTULO I">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">I</span>
+      </div>
+      <h2 class="revelar">Cómo empezó todo</h2>
+      <p class="apertura-sub revelar">El grupo, el número equivocado y siete días</p>
+    </header>
+    <div class="texto">
+<p class="revelar capitular">Nos conocimos en un grupo de WhatsApp donde había gente de muchos países. Tú eras de Barcelona y yo de Querétaro, a un océano de distancia. No fue algo que dijiste en específico; fue tu manera de ser lo que me llamó la atención. Y el hecho de que hablaras un poco conmigo en el grupo hizo que me gustaras. Por eso quise escribirte por privado, para hablar más y conocernos.</p>
+<p class="revelar">Ahora me da risa: un día antes de escribirte a ti, me equivoqué de número. Al día siguiente sí te escribí a ti.</p>
+<p class="revelar">Al principio no pensaba nada, mami. Solo quería conocerte un poco más y saber de ti. Pero todo salió tan natural. Del 10 al 17 de febrero de 2021 hablamos, me acuerdo perfectamente que fue una semana. Me gustaba hablarte, me desvelaba, sonreía con tus mensajes y estaba ansioso por mandarte los míos. Eso fue lo que me hizo quedarme todos estos años contigo.</p>
+<p class="revelar">Hablábamos de tonterías, nos íbamos conociendo poco a poco y, sí, nos estábamos ligando un poquito. No hubo nada complicado ni algo en especial que yo hiciera. Fue solamente nuestra manera de ser.</p>
+<p class="revelar">Y el 17 de febrero te dije que estaba volviendo a sonreír con tus mensajes, y que no sabía cómo reaccionar ante eso. Tú me contestaste lo mismo. No hizo falta preguntar nada: <mark class="subrayado">los dos entendimos que ya éramos novios</mark>.</p>
+<p class="revelar">Hoy, casi seis años después, <mark class="subrayado">lo que siento por ti es el amor más grande que he tenido en mi vida</mark>.</p>
+<figure id="postal-corazon" class="postal-caja postal-corazon revelar" aria-label="Animación de un corazón dibujado en vivo">
+  <div id="escena-corazon" class="postal-escena" role="button" tabindex="0" aria-label="Tocar para dibujar el corazón">
+    <svg class="postal-svg" viewBox="0 0 480 240" preserveAspectRatio="xMidYMid slice">
+      <line x1="60" y1="120" x2="155" y2="120" stroke="rgba(244,207,87,.16)" stroke-width="1"/>
+      <line x1="325" y1="120" x2="420" y2="120" stroke="rgba(244,207,87,.16)" stroke-width="1"/>
+      <circle class="corazon-guia" cx="240" cy="116" r="76"/>
+      <circle class="corazon-onda" cx="240" cy="116" r="56"/>
+      <g class="corazon-grupo">
+        <path class="corazon-trazo" pathLength="100" d="M240 166 C194 136, 174 110, 174 88 C174 68, 190 56, 208 56 C222 56, 234 64, 240 75 C246 64, 258 56, 272 56 C290 56, 306 68, 306 88 C306 110, 286 136, 240 166 Z"/>
+      </g>
+      <circle class="corazon-destello d1" cx="152" cy="72" r="2.2"/>
+      <circle class="corazon-destello d2" cx="332" cy="68" r="2.5"/>
+      <circle class="corazon-destello d3" cx="344" cy="148" r="1.9"/>
+      <circle class="corazon-destello d4" cx="138" cy="152" r="2"/>
+      <circle class="corazon-destello d5" cx="240" cy="34" r="1.8"/>
+      <circle class="corazon-destello d6" cx="294" cy="176" r="1.7"/>
+    </svg>
+  </div>
+  <figcaption class="postal-pie">
+    <p id="corazon-caption" class="postal-caption">Toca para dibujar el corazón</p>
+    <button id="corazon-btn" class="postal-btn" type="button">Dibujar</button>
+  </figcaption>
+</figure>
+<h3 class="revelar"><span>La primera vez que te vi</span></h3>
+<p class="revelar">La primera vez que escuché tu voz y te vi en video fue en Discord. Traías una sudadera, tenías el pelo rojo y se te tapaban los ojos. Estabas súper nerviosa y tímida.</p>
+<p class="revelar">Y tu voz se escuchaba tan sweet, tan bonita, tan tranquila. La verdad no recuerdo qué hicimos en esa llamada, creo que nada más estuvimos ahí un ratillo hablando. Pero fue de los momentos más bonitos que he tenido.</p>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="indice"><span class="pag-dir">← Anterior</span><span class="pag-nombre">Índice</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="cap-2"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">II · Lo que amo de ti</span></button>
+</nav>
+  </section>
+  <section id="cap-2" class="pliego capitulo cap-2" data-titulo="Lo que amo de ti" data-folio="CAPÍTULO II">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">II</span>
+      </div>
+      <h2 class="revelar">Lo que amo de ti</h2>
+      <p class="apertura-sub revelar">Tu risa, tu voz, tus ojos y la paz de que existas</p>
+    </header>
+    <div class="texto">
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">01</span><div class="amo-cuerpo"><h4>Tu risa</h4><p><mark class="subrayado">Es la risa más bonita que he escuchado en toda mi vida</mark>. La tengo guardada en mi mente. Cuando te ríes y muestras tus dientes, me fascina. Tu sonrisa y tu risa son lo que más me gusta de ti cuando te ríes.</p></div></article>
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">02</span><div class="amo-cuerpo"><h4>Tu voz</h4><p>Tu voz me impone, y me encanta. También la tengo guardada en mi mente, y es lo que más amo de ti. Es lo que quiero siempre: escucharte.</p></div></article>
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">03</span><div class="amo-cuerpo"><h4>Cómo me hablas</h4><p>Me dices “Dilly”, y es una manera muy bonita de decirme, sin usar mi nombre. Me hablas lindo, y me gusta cómo me hablas, incluso cuando estás enojada.</p></div></article>
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">04</span><div class="amo-cuerpo"><h4>Tus ojos</h4><p>Si te soy sincero, no sé si cuenta como un recuerdo, pero lo mejor de todo son tus ojos. Cuando veo solo tus ojos, cuando me miras, es lo más lindo que hay, y es lo que más tengo en mi mente.</p></div></article>
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">05</span><div class="amo-cuerpo"><h4>Lo que me das sin hacer nada</h4><p>Lo que me da paz es estar contigo. No necesito más. No necesito hablar ni que nos comuniquemos de alguna manera: me basta estar en videollamada, aunque tú estés viendo Instagram y yo también. Estoy en paz, me siento a gusto, me siento pleno. Claro que también me da paz cuando hablamos, cuando me consientes y cuando hacemos cosas juntos. Pero <mark class="subrayado">lo que de verdad me da paz es que tú existas</mark>.</p></div></article>
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">06</span><div class="amo-cuerpo"><h4>Cómo me haces sentir</h4><p>Tu amor me hizo sentir importante y feliz. Cómo me ves, cómo te gusto físicamente y mentalmente, me hace sentir pleno. Esas cosas pequeñas, como cuando me felicitabas o decías que era la persona más guapa que existe, me marcaron siempre y me siguen marcando hasta hoy.</p></div></article>
+<article class="amo revelar"><span class="amo-num" aria-hidden="true">07</span><div class="amo-cuerpo"><h4>Que estés</h4><p>Cuando he estado mal, no ha hecho falta que hagas algo en específico. Con el simple hecho de estar, me hacías sentir súper lindo. No era necesario que me dijeras palabras ni mucho menos: solo con estar y hacerme compañía me sentía acompañado, de la manera más linda posible. Es algo que siempre voy a tratar de atesorar.</p></div></article>
+<aside id="lirios-cierre" class="lirios-cierre revelar" aria-label="Guardar esto con lirios y corazones">
+  <span class="lirios-icono" aria-hidden="true">
+    <svg viewBox="0 0 44 58" width="38" height="48">
+      <path d="M22 55 Q23 41 22 29" fill="none" stroke="#5b9a68" stroke-width="2" stroke-linecap="round"/>
+      <path d="M22 44 C13 42 9 36 11 32 C16 33 20 38 22 43 Z" fill="#4f8b5d"/>
+      <path d="M22 47 C30 45 35 39 33 35 C28 36 24 41 22 46 Z" fill="#63a670"/>
+      <path d="M22 29 C13 24 9 13 15 6 C19 12 21 20 22 28 Z" fill="#f7f4ec" stroke="#d5dfd3" stroke-width=".7"/>
+      <path d="M22 29 C31 24 35 13 29 6 C25 12 23 20 22 28 Z" fill="#f7f4ec" stroke="#d5dfd3" stroke-width=".7"/>
+      <path d="M22 29 C17 19 18 8 22 3 C26 8 27 19 22 29 Z" fill="#ffffff" stroke="#dde6db" stroke-width=".7"/>
+      <path d="M22 28 C12 27 6 21 8 15 C14 17 18 22 22 28 Z" fill="#edf3ea"/>
+      <path d="M22 28 C32 27 38 21 36 15 C30 17 26 22 22 28 Z" fill="#edf3ea"/>
+      <circle cx="19" cy="14" r="1.4" fill="#f4cf57"/><circle cx="22" cy="12" r="1.4" fill="#f4cf57"/><circle cx="25" cy="14" r="1.4" fill="#f4cf57"/>
+    </svg>
+  </span>
+  <button id="lirios-btn" class="lirios-btn" type="button">Guardar todo esto</button>
+  <p id="lirios-nota" class="lirios-nota">Toca para llenar la pantalla de lirios y corazones.</p>
+</aside>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-1"><span class="pag-dir">← Anterior</span><span class="pag-nombre">I · Cómo empezó todo</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="cap-3"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">III · Nuestros momentos</span></button>
+</nav>
+  </section>
+  <section id="cap-3" class="pliego capitulo cap-3" data-titulo="Nuestros momentos" data-folio="CAPÍTULO III">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">III</span>
+      </div>
+      <h2 class="revelar">Nuestros momentos</h2>
+      <p class="apertura-sub revelar">La piedra en la playa, tus regalos y nuestra casita</p>
+    </header>
+    <div class="texto">
+<p class="revelar capitular">Nunca nos hemos visto en persona. Ni una sola vez. Y aun así, tengo recuerdos que son míos y tuyos.</p>
+<h3 class="revelar"><span>La playa</span></h3>
+<p class="revelar">El que más guardo es el de una vez que te acompañé a la playa, por videollamada. Fue en los primeros meses de nuestra relación. Para ti era la tarde y para mí era temprano, por la mañana. Fue un día muy tranquilo: yo solo te acompañé mientras ibas caminando por la playa y yendo a distintos lugares.</p>
+<p class="revelar">Y ahí pusiste nuestras iniciales en una piedra. Mami, la verdad fue lo más hermoso. <mark class="subrayado">Ese tipo de cosas se quedan como tatuadas, aunque sea en una piedra</mark>. Había gente alrededor y a ti te dio igual, lo hiciste, y además le tomaste una foto. Lo hiciste sin ninguna razón anterior, así nomás, y eso es lo que más me encantó. Se me quedó para toda la vida.</p>
+<p class="revelar">También me acuerdo del ruido del mar y de tu voz, tan cálida y feliz de que estuviéramos juntos mientras caminabas por la playa.</p>
+<figure id="postal-playa" class="postal-caja postal-playa revelar" aria-label="Postal animada de la playa y la piedra con iniciales H + D">
+  <div id="escena-playa" class="postal-escena" role="button" tabindex="0" aria-label="Tocar la piedra para grabar las iniciales H + D">
+    <svg class="postal-svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="sol-playa" cx="50%" cy="54%" r="48%">
+          <stop offset="0%" stop-color="#f4cf57" stop-opacity=".42"/>
+          <stop offset="55%" stop-color="#f4cf57" stop-opacity=".1"/>
+          <stop offset="100%" stop-color="#0b1813" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="piedra-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#3c4d43"/>
+          <stop offset="100%" stop-color="#202e26"/>
+        </linearGradient>
+      </defs>
+      <rect width="480" height="270" fill="url(#sol-playa)"/>
+      <circle class="estrella-suave" cx="84" cy="44" r="1.4" fill="#fce69d"/>
+      <circle class="estrella-suave e2" cx="378" cy="36" r="1.7" fill="#fce69d"/>
+      <circle class="estrella-suave e3" cx="424" cy="68" r="1.2" fill="#f2ece1"/>
+      <circle class="estrella-suave" cx="152" cy="28" r="1.1" fill="#f2ece1"/>
+      <circle cx="240" cy="118" r="24" fill="#f4cf57" fill-opacity=".22"/>
+      <circle cx="240" cy="118" r="14" fill="#fce69d" fill-opacity=".68"/>
+      <line x1="0" y1="126" x2="480" y2="126" stroke="#f4cf57" stroke-opacity=".26" stroke-width="1"/>
+      <g class="ola-1">
+        <path d="M-30 148 Q50 138 130 148 T290 148 T450 148 T530 148" fill="none" stroke="#f4cf57" stroke-opacity=".28" stroke-width="1.3"/>
+        <path d="M-30 164 Q60 155 150 164 T330 164 T510 164" fill="none" stroke="#f2ece1" stroke-opacity=".16" stroke-width="1.1"/>
+      </g>
+      <g class="ola-2">
+        <path d="M-30 182 Q70 172 170 182 T370 182 T530 182" fill="none" stroke="#f2ece1" stroke-opacity=".2" stroke-width="1.2"/>
+        <path d="M-20 196 Q110 188 240 195 T500 194 L500 270 L-20 270 Z" fill="#18271e" fill-opacity=".92"/>
+      </g>
+      <g class="piedra-hit">
+        <ellipse class="piedra-halo" cx="240" cy="216" rx="68" ry="28" fill="#f4cf57" fill-opacity=".2"/>
+        <ellipse cx="242" cy="233" rx="54" ry="11" fill="#07100c" fill-opacity=".65"/>
+        <path d="M188 214 C188 192, 212 180, 242 181 C272 182, 294 195, 292 214 C290 230, 266 236, 238 235 C208 234, 188 228, 188 214 Z" fill="url(#piedra-grad)" stroke="#f4cf57" stroke-opacity=".42" stroke-width="1.3"/>
+        <path class="iniciales-trazo" d="M212 200 L212 218 M224 200 L224 218 M212 209 L224 209 M235 209 L245 209 M240 204 L240 214 M256 200 L256 218 M256 200 C270 200, 270 218, 256 218" fill="none" stroke="#f4cf57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="postal-pie">
+    <p id="postal-caption" class="postal-caption">Toca la piedra en la orilla</p>
+    <button id="postal-btn" class="postal-btn" type="button">Grabar iniciales</button>
+  </figcaption>
+</figure>
+<h3 class="revelar"><span>Una serie y una mirada</span></h3>
+<p class="revelar">Hay un video que me encanta. Estábamos viendo una serie y, de repente, tú te me quedas viendo, me ves súper lindo, y yo también empiezo a verte a ti. Nos quedamos intercambiando miradas.</p>
+<p class="revelar">Se me hace demasiado lindo porque no es que no quisiera, pero hasta entonces no había podido rescatar momentos nuestros grabándolos. Es de los primeros momentos que pude atesorar.</p>
+<h3 class="revelar"><span>Lo que me has regalado</span></h3>
+<p class="revelar">Mami, sigo atesorando completamente cualquier cosa tuya. Una vez me mandaste un paquete con varias cosas tuyas, y ahí venía el Overwatch. Es uno de los regalos más bonitos que me han dado, porque nadie me había regalado algo en el sentido de una relación. Fuiste la primera.</p>
+<p class="revelar">También me regalaste unas flores con Hot Wheels, me regalaste el Snorlax, me has comprado comida. Cada cosa la guardo y la cuido. Lo que más me encanta de todo eso es el detalle: que pensaras en mí, que quisieras darme algo, que quisieras que yo sintiera que estabas ahí. A lo mejor no siempre teníamos con qué, pero siempre tratábamos de regalarnos algo.</p>
+<h3 class="revelar"><span>Nuestros juegos</span></h3>
+<p class="revelar">Hemos jugado Mario Kart en la Nintendo Switch, Peak, Fortnite y Overwatch. Con Overwatch nos viciábamos: había momentos en los que nos la pasábamos jugando y jugando.</p>
+<p class="revelar">Y en el celular jugábamos muchísimo en Plato, donde me ganabas muchas veces. Jugábamos parchís, y ahí también me humillabas. Y en basta también, igual: de verdad, era impresionante.</p>
+<h3 class="revelar"><span>Nuestra casita en Minecraft</span></h3>
+<p class="revelar">También tuvimos nuestro mundo de Minecraft, en un server que hicimos. Ahí me ayudaste muchísimo. Tenías muchos gatos y hacías muchas cosas de la casa. Pudimos hacer una casita súper bonita, con muchos gatos y animales.</p>
+<p class="revelar">Me hubiera gustado que ese server no se perdiera, porque ya no existe. Pero esos son de los momentos más bonitos que pude pasar contigo, porque jugué muchísimo contigo. Eso sí me trae muchos recuerdos lindos.</p>
+<figure id="postal-minecraft" class="postal-caja postal-minecraft revelar" aria-label="Postal animada de nuestra casita en Minecraft en el bosque">
+  <div id="escena-minecraft" class="postal-escena" role="button" tabindex="0" aria-label="Tocar la casita de Minecraft para encender las luces y ver los gatitos">
+    <svg class="postal-svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="mc-luz-casa" cx="50%" cy="66%" r="42%">
+          <stop offset="0%" stop-color="#f4cf57" stop-opacity=".36"/>
+          <stop offset="55%" stop-color="#f4cf57" stop-opacity=".1"/>
+          <stop offset="100%" stop-color="#0b1812" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="mc-luz-farol" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fce69d" stop-opacity=".55"/>
+          <stop offset="100%" stop-color="#f4cf57" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <!-- Estrellitas cuadradas y luna de bloques -->
+      <rect class="estrella-suave" x="62" y="30" width="3" height="3" fill="#fce69d"/>
+      <rect class="estrella-suave e2" x="148" y="22" width="2.5" height="2.5" fill="#f2ece1"/>
+      <rect class="estrella-suave e3" x="284" y="26" width="3" height="3" fill="#f2ece1"/>
+      <rect class="estrella-suave" x="342" y="44" width="2.5" height="2.5" fill="#fce69d"/>
+      <rect class="estrella-suave e2" x="438" y="34" width="3" height="3" fill="#f2ece1"/>
+      <rect x="386" y="28" width="22" height="22" fill="#fce69d" fill-opacity=".82"/>
+      <rect x="392" y="32" width="12" height="12" fill="#fff7d6" fill-opacity=".5"/>
+
+      <!-- Halo cálido general al encender -->
+      <rect class="mc-glow" width="480" height="270" fill="url(#mc-luz-casa)"/>
+
+      <!-- Bosque lejano (bioma verde normal) -->
+      <path d="M0 178 H56 V164 H102 V174 H158 V186 H326 V170 H384 V158 H432 V174 H480 V214 H0 Z" fill="#132c1d"/>
+
+      <!-- Árboles de roble en bloques (izquierda) -->
+      <rect x="46" y="142" width="14" height="68" fill="#422f20"/>
+      <rect x="22" y="96" width="62" height="48" fill="#1e462d"/>
+      <rect x="34" y="80" width="38" height="20" fill="#285b3a"/>
+      <rect x="28" y="112" width="18" height="16" fill="#2f6b44"/>
+
+      <rect x="96" y="160" width="12" height="50" fill="#3b291c"/>
+      <rect x="78" y="126" width="48" height="36" fill="#245335"/>
+      <rect x="88" y="114" width="28" height="16" fill="#2f6b44"/>
+
+      <!-- Árboles de roble en bloques (derecha) -->
+      <rect x="418" y="140" width="14" height="70" fill="#422f20"/>
+      <rect x="394" y="94" width="62" height="48" fill="#1e462d"/>
+      <rect x="406" y="78" width="38" height="20" fill="#285b3a"/>
+      <rect x="430" y="110" width="18" height="16" fill="#2f6b44"/>
+
+      <rect x="372" y="162" width="12" height="48" fill="#3b291c"/>
+      <rect x="354" y="128" width="48" height="36" fill="#245335"/>
+      <rect x="364" y="116" width="28" height="16" fill="#2f6b44"/>
+
+      <!-- Suelo de bloques de pasto verde -->
+      <rect x="0" y="206" width="480" height="64" fill="#182d20"/>
+      <rect x="0" y="206" width="480" height="12" fill="#2e633e"/>
+      <rect x="24" y="218" width="44" height="6" fill="#245032"/>
+      <rect x="132" y="218" width="66" height="6" fill="#245032"/>
+      <rect x="296" y="218" width="74" height="6" fill="#245032"/>
+      <rect x="412" y="218" width="48" height="6" fill="#245032"/>
+      <!-- Caminito de piedra frente a la puerta -->
+      <rect x="224" y="218" width="32" height="10" fill="#3d4d44"/>
+      <rect x="218" y="232" width="44" height="12" fill="#34423a"/>
+      <rect x="228" y="248" width="28" height="10" fill="#2b3730"/>
+
+      <!-- Casita minimalista de madera (roble) -->
+      <!-- Chimenea -->
+      <rect x="276" y="106" width="14" height="30" fill="#39443e"/>
+      <!-- Techo escalonado -->
+      <rect x="166" y="138" width="148" height="12" fill="#3c2b1e"/>
+      <rect x="178" y="126" width="124" height="12" fill="#493525"/>
+      <rect x="192" y="114" width="96" height="12" fill="#543d2b"/>
+      <rect x="210" y="104" width="60" height="10" fill="#5f4631"/>
+      <!-- Paredes -->
+      <rect x="178" y="150" width="124" height="58" fill="#5e4530"/>
+      <rect x="178" y="150" width="8" height="58" fill="#433021"/>
+      <rect x="294" y="150" width="8" height="58" fill="#433021"/>
+      <line x1="186" y1="164" x2="294" y2="164" stroke="#4c3726" stroke-width="1"/>
+      <line x1="186" y1="180" x2="294" y2="180" stroke="#4c3726" stroke-width="1"/>
+      <line x1="186" y1="194" x2="294" y2="194" stroke="#4c3726" stroke-width="1"/>
+      <!-- Puerta -->
+      <rect x="228" y="168" width="24" height="40" fill="#3a281c"/>
+      <rect x="232" y="172" width="16" height="14" fill="#4c3525"/>
+      <rect x="246" y="188" width="3" height="3" fill="#f4cf57"/>
+      <!-- Ventanas (se encienden en amarillo) -->
+      <rect x="192" y="164" width="24" height="22" fill="#332318"/>
+      <rect class="mc-ventana" x="195" y="167" width="18" height="16"/>
+      <line x1="204" y1="167" x2="204" y2="183" stroke="#332318" stroke-width="1.5"/>
+      <line x1="195" y1="175" x2="213" y2="175" stroke="#332318" stroke-width="1.5"/>
+
+      <rect x="264" y="164" width="24" height="22" fill="#332318"/>
+      <rect class="mc-ventana" x="267" y="167" width="18" height="16"/>
+      <line x1="276" y1="167" x2="276" y2="183" stroke="#332318" stroke-width="1.5"/>
+      <line x1="267" y1="175" x2="285" y2="175" stroke="#332318" stroke-width="1.5"/>
+
+      <!-- Faroles a los costados -->
+      <circle class="mc-glow" cx="151" cy="176" r="34" fill="url(#mc-luz-farol)"/>
+      <rect x="148" y="178" width="6" height="30" fill="#422f20"/>
+      <rect x="146" y="168" width="10" height="12" fill="#27322c"/>
+      <rect class="mc-farol-luz" x="148" y="171" width="6" height="6"/>
+
+      <circle class="mc-glow" cx="329" cy="176" r="34" fill="url(#mc-luz-farol)"/>
+      <rect x="326" y="178" width="6" height="30" fill="#422f20"/>
+      <rect x="324" y="168" width="10" height="12" fill="#27322c"/>
+      <rect class="mc-farol-luz" x="326" y="171" width="6" height="6"/>
+
+      <!-- Gatito izquierdo (naranja/crema en bloques) -->
+      <g class="mc-gato-izq">
+        <rect x="94" y="198" width="6" height="4" fill="#d99a4e"/>
+        <rect x="100" y="194" width="18" height="12" fill="#e5af66"/>
+        <rect x="102" y="206" width="4" height="6" fill="#d99a4e"/>
+        <rect x="112" y="206" width="4" height="6" fill="#d99a4e"/>
+        <rect x="114" y="186" width="12" height="11" fill="#f0c382"/>
+        <rect x="115" y="183" width="3" height="3" fill="#d99a4e"/>
+        <rect x="122" y="183" width="3" height="3" fill="#d99a4e"/>
+        <rect x="117" y="190" width="2" height="2" fill="#16241d"/>
+        <rect x="122" y="190" width="2" height="2" fill="#16241d"/>
+        <rect x="119" y="193" width="3" height="2" fill="#f7e6c9"/>
+      </g>
+      <path class="mc-corazon-pixel" d="M118 175 h2 v-2 h2 v2 h2 v2 h-2 v2 h-2 v-2 h-2 z" fill="#f4cf57"/>
+
+      <!-- Gatito derecho (blanco y negro en bloques) -->
+      <g class="mc-gato-der">
+        <rect x="380" y="198" width="6" height="4" fill="#232c27"/>
+        <rect x="362" y="194" width="18" height="12" fill="#f2ece1"/>
+        <rect x="368" y="194" width="8" height="7" fill="#232c27"/>
+        <rect x="364" y="206" width="4" height="6" fill="#f2ece1"/>
+        <rect x="374" y="206" width="4" height="6" fill="#232c27"/>
+        <rect x="354" y="186" width="12" height="11" fill="#f2ece1"/>
+        <rect x="355" y="183" width="3" height="3" fill="#232c27"/>
+        <rect x="362" y="183" width="3" height="3" fill="#232c27"/>
+        <rect x="356" y="190" width="2" height="2" fill="#16241d"/>
+        <rect x="361" y="190" width="2" height="2" fill="#16241d"/>
+        <rect x="358" y="193" width="3" height="2" fill="#f4cf57" fill-opacity=".85"/>
+      </g>
+      <path class="mc-corazon-pixel c2" d="M357 175 h2 v-2 h2 v2 h2 v2 h-2 v2 h-2 v-2 h-2 z" fill="#f4cf57"/>
+    </svg>
+  </div>
+  <figcaption class="postal-pie">
+    <p id="minecraft-caption" class="postal-caption">Toca la casita para encender las luces</p>
+    <button id="minecraft-btn" class="postal-btn" type="button">Encender luces</button>
+  </figcaption>
+</figure>
+<h3 class="revelar"><span>Cada momento</span></h3>
+<p class="revelar">No tengo un aniversario o un cumpleaños en concreto que pueda señalar, porque para mí cada momento era especial. Todo se me hacía súper bonito: el simple hecho de estar hablando, de reírnos, de platicar el uno con el otro.</p>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-2"><span class="pag-dir">← Anterior</span><span class="pag-nombre">II · Lo que amo de ti</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="cap-4"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">IV · Amarnos a distancia</span></button>
+</nav>
+  </section>
+  <section id="cap-4" class="pliego capitulo cap-4" data-titulo="Amarnos a distancia" data-folio="CAPÍTULO IV">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">IV</span>
+      </div>
+      <h2 class="revelar">Amarnos a distancia</h2>
+      <p class="apertura-sub revelar">Nueve mil kilómetros y dormirnos en llamada</p>
+      <div id="distancia-panel" class="distancia-panel revelar" aria-label="Ruta viva de Querétaro, México a Barcelona, España: 9,340 kilómetros">
+  <svg class="mapa-arc-svg" viewBox="0 0 420 82" aria-hidden="true">
+    <path class="arco-base" d="M24 64 Q210 2 396 64"/>
+    <path id="arco-vivo" class="arco-vivo" d="M24 64 Q210 2 396 64"/>
+    <text x="210" y="25" text-anchor="middle" fill="var(--tinta-suave)" font-family="var(--meta)" font-size="9" letter-spacing="2.4">9,340 KM</text>
+    <circle cx="24" cy="64" r="4" fill="var(--amarillo)"/>
+    <circle cx="396" cy="64" r="4" fill="var(--amarillo)"/>
+    <circle id="pulso-bcn" class="ciudad-pulso" cx="396" cy="64" r="7"/>
+    <circle id="viajero-luz" class="viajero-luz" cx="24" cy="64" r="4.5"/>
+  </svg>
+  <div class="distancia-relojes">
+    <div class="ciudad-col">
+      <span class="ciudad-nom">Querétaro, MX</span>
+      <span id="hora-qro" class="ciudad-hora">--:--</span>
+    </div>
+    <button id="btn-abrazo" class="btn-abrazo" type="button">Cruzar el océano</button>
+    <div class="ciudad-col der">
+      <span class="ciudad-nom">Barcelona, ES</span>
+      <span id="hora-bcn" class="ciudad-hora">--:--</span>
+    </div>
+  </div>
+  <p id="distancia-eco" class="distancia-eco">Hora local en este momento en cada lado del océano.</p>
+</div>
+    </header>
+    <div class="texto">
+<h3 class="revelar"><span>Lo más difícil</span></h3>
+<p class="revelar capitular">Lo más difícil de amarnos a distancia es que todo se queda detrás de una pantalla. No puedo tocarte, no puedo verte físicamente, y eso limita muchísimas cosas. Nos limitan los tiempos, las cosas que hacer, y a veces hasta saber qué hacer juntos. Muchas veces nos sentíamos más cómodos solo estando juntos, o viendo una serie y maratoneándola. Y creo que gran parte de todo esto es la comunicación: es una parte muy complicada de una relación así.</p>
+<p class="revelar">Y lo entiendo, mami. Son casi seis años. ¿Quién espera tanto tiempo sin poder verse y sigue amándose? Es complicadísimo. Pero yo le he puesto muchísimo esmero, dedicación, paciencia y amor a esto, para que lleguemos hasta aquí. Porque en ningún momento he querido cambiarte por nada ni dejarte. Me gusta estar contigo, y siempre he tratado de que te sientas cómoda con todo y de que seas feliz.</p>
+<h3 class="revelar"><span>Lo que me da fuerza</span></h3>
+<p class="revelar">Lo que me da fuerza es pensar en el futuro, en lo que podemos ser ya estando juntos. Formar una familia, tener una casa. Enseñarte México, mis costumbres, mis comidas, mi casa, a mis papás y a mi familia. Eso es lo que me hace querer seguir.</p>
+<p class="revelar">Y los días difíciles se quedan en eso, en días difíciles. No me quedo mortificándome todos los días con el “¿y ahora qué hacemos?”. Mi manera de verlo es seguir adelante y tratar de ser lo más feliz posible, aunque sea por momentos.</p>
+<h3 class="revelar"><span>Cómo nos sentíamos cerca</span></h3>
+<p class="revelar">Lo que hacíamos para sentirnos cerca era casi todo. Pasábamos el día juntos: tú en tu casa y yo en la mía, en llamada, aunque a veces uno estuviera ocupado y el otro estuviera haciendo otra cosa. Lo importante era hacer cosas juntos. Videollamadas, jugar, ver una serie o una película, ayudarnos cuando alguno tenía un problema, platicarnos el día a día. Todo. Hasta dormir: nos dormíamos juntos, a nuestra manera, para sentirnos más cerca.</p>
+<h3 class="revelar"><span>Dormirnos juntos</span></h3>
+<p class="revelar">Me acuerdo muchísimo de una de las primeras veces, o la primera, si no me equivoco, que nos quedamos dormidos en videollamada, cada quien en su laptop, en una llamada de Discord. Creo que fue de los momentos más confortables que he tenido en mi vida. Fue cuando mejor dormí y me sentí feliz en todo momento de mi sueño, hasta que desperté. Fue como simular que de verdad habíamos dormido juntos.</p>
+<p class="revelar">Aunque parezca algo tan pequeño, <mark class="subrayado">para mí es el momento más feliz y más seguro que he tenido en toda mi vida</mark>. Después lo hicimos más veces. Me daba mucha seguridad saber que tú estabas descansando. Verte descansar, sobre todo cuando salías del trabajo después de una jornada larga, me hacía muy feliz. Sentía que estaba ahí contigo, cuidándote, y sentía cosas que nunca había sentido: un amor intenso, que trataba de transmitirte aunque estuvieras dormida.</p>
+<h3 class="revelar"><span>El día que te vea</span></h3>
+<p class="revelar">Me he imaginado toda mi vida el primer día que te pueda ver. Siempre he estado muy emocionado de que llegue ese día. Y la verdad, no me caerían las palabras. Solo te abrazaría durante muchísimo tiempo, y después te besaría. Es algo que siempre tengo en mi mente y que me hace muy feliz.</p>
+<h3 class="revelar"><span>Lo que más extraño</span></h3>
+<p class="revelar">El contacto es lo que más extraño y lo que más quisiera. El simple hecho de estar acostados, yo abrazándote, tú haciéndome piojito o yo a ti, dándote besitos. <mark class="subrayado">Todo eso que nunca hemos vivido, pero que ya sé que quiero vivir contigo</mark>.</p>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-3"><span class="pag-dir">← Anterior</span><span class="pag-nombre">III · Nuestros momentos</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="cap-5"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">V · Mis errores</span></button>
+</nav>
+  </section>
+  <section id="cap-5" class="pliego capitulo cap-5" data-titulo="Mis errores" data-folio="CAPÍTULO V">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">V</span>
+      </div>
+      <h2 class="revelar">Mis errores</h2>
+      <p class="apertura-sub revelar">Lo que aprendí, lo que me guardé y lo que quiero mejorar</p>
+    </header>
+    <div class="texto">
+<p class="revelar capitular">Mami, este capítulo es de los difíciles. No es fácil ponerme a pensar en qué te fallé, y no sé si lo voy a saber expresar bien, pero quiero ser honesto contigo.</p>
+<h3 class="revelar"><span>Cuando el cansancio me ganaba</span></h3>
+<p class="revelar">Siento que siempre le di prioridad a lo nuestro, pero también que a veces fui un poco egoísta. Había ocasiones en las que estaba muy cansado y solamente quería dormir. Mi mente no daba para más y le hacía más caso a mi cuerpo. Después me sentía mal, porque yo sabía que tú querías estar conmigo.</p>
+<p class="revelar">Nunca hice nada malo a propósito. Siempre traté de ser comprensivo y siempre fui con las ganas de que todo fuera positivo y ameno, de que tú te sintieras a gusto y feliz. A lo mejor hay cosas en las que fallé y que ahorita no se me vienen a la mente. <mark class="subrayado">Si hice algo mal, tú me lo puedes decir, y yo quiero escucharlo</mark>.</p>
+<h3 class="revelar"><span>Esperar tu mensaje</span></h3>
+<p class="revelar">También siento que a veces pude fallarte al esperar. Casi siempre eras tú la que daba la iniciativa, y yo me quedaba esperando tu mensaje para contestarte luego, luego.</p>
+<p class="revelar">No era porque no quisiera escribirte, yo te hubiera mandado muchos más. Era más que nada porque tú siempre estabas trabajando y no quería molestarte. Y cuando no estabas trabajando o andabas haciendo otra cosa, también trataba de darte tu espacio, para que cuando estuvieras lista me pudieras hablar sin problema. Porque aunque yo estuviera ocupado, siempre quería estar contigo, siempre quería que me mandaras mensajes, siempre quería estar en llamada contigo. Pero entiendo que a lo mejor, de tu lado, eso se sintió mal.</p>
+<h3 class="revelar"><span>Nuestra rutina</span></h3>
+<p class="revelar">A lo mejor, como no teníamos tantas cosas que hacer, a veces los días se volvían un poco monótonos. Pero a mí, la verdad, me gustaba mucho. Era una rutina que me hacía sentir en paz: que nos fuéramos a acostar, que estuviéramos viendo videitos, que a veces nos quedáramos platicando. Era mi zona de confort y lo que más me encantaba hacer contigo.</p>
+<h3 class="revelar"><span>Lo que me guardé</span></h3>
+<p class="revelar">Yo quería hacer muchas más cosas contigo. Pero veía que tú trabajabas y no quería sobrecargarte ni que te desgastaras más. Por eso me parecía buena idea algo sencillo: ver una película, platicar mientras comías o cenabas, jugar o hacer alguna cosita.</p>
+<p class="revelar">Y si algo siento que me guardé, fue decirte más lo que sentía. Me hubiera gustado decirte “te amo” más veces, expresarme más, poder decirte todos los días cuánto te amo. Aunque no te lo dijera, yo lo pensaba, y ahí estaba presente. Ahora, en estos meses de ausencia en los que te extraño tanto, de verdad me gustaría decírtelo.</p>
+<aside id="nota-margen" class="nota-margen revelar" aria-label="Nota al margen">
+  <button id="nota-margen-btn" class="nota-margen-btn" type="button" aria-expanded="false">
+    <span>Nota al margen · lo que me guardé</span>
+    <span id="nota-margen-estado">Abrir</span>
+  </button>
+  <div class="nota-margen-cuerpo">
+    <div class="nota-margen-interior">
+      <p class="nota-linea">Te amo cuando estamos hablando.</p>
+      <p class="nota-linea">Te amo cuando estamos en silencio.</p>
+      <p class="nota-linea">Y te amo hoy, aunque no estemos hablando.</p>
+    </div>
+  </div>
+</aside>
+<h3 class="revelar"><span>Lo que he aprendido</span></h3>
+<p class="revelar">He evolucionado mucho, sobre todo mentalmente. Tengo más madurez emocional. Aunque hubiera momentos de ausencia o de silencio, yo me quedaba tranquilo, porque tenía esta confianza y este amor que me encanta. Fui creciendo poco a poco en la relación, como pareja y como persona, y siento que hoy soy mucho mejor que al inicio.</p>
+<h3 class="revelar"><span>Lo que quiero hacer mejor</span></h3>
+<p class="revelar">Siempre traté de echarle todas las ganas posibles a lo nuestro, pero me gustaría dar más. Tener más detalles contigo, hacerte más regalos, tener más iniciativa para que hagamos cosas y expresarte más lo que siento. Aunque a veces parezca que no es necesario decirlo, si yo lo siento, te lo puedo expresar.</p>
+<p class="revelar">Y quiero seguir siendo empático, cariñoso y empalagoso. A lo mejor parece que eso se me fue borrando con el tiempo, pero genuinamente no. Lo sigo teniendo bien presente. Solo que mucho de ese amor empalagoso es físico, y no te tengo aquí para dártelo.</p>
+<p class="revelar">También quiero tener más constancia y ahorrar, para poder hacer más cosas contigo. Eso se fue desvaneciendo poco a poco: el ahorrar, el decir “en tal fecha nos vamos a ver”. Es de lo que más me pega, porque no se pudo cumplir ninguna de esas promesas. Y me gustaría cumplirlas.</p>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-4"><span class="pag-dir">← Anterior</span><span class="pag-nombre">IV · Amarnos a distancia</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="cap-6"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">VI · Nuestras canciones</span></button>
+</nav>
+  </section>
+  <section id="cap-6" class="pliego capitulo cap-6 musical" data-titulo="Nuestras canciones" data-folio="CAPÍTULO VI">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">VI</span>
+      </div>
+      <h2 class="revelar">Nuestras canciones</h2>
+      <p class="apertura-sub revelar">Lado A y Lado B · la música que suena a nosotros</p>
+    </header>
+    <div class="texto">
+<p class="revelar capitular">Mami, desde el mero inicio de nuestra relación hicimos una playlist con muchas canciones. Aquí hay canciones que son de los dos y otras que a mí me recuerdan a ti. Todas son especiales porque somos nosotros, y las tengo marcadas dentro de mí.</p>
+<h3 class="revelar"><span class="lado-etiqueta">Lado A · 24 pistas</span><span>Canciones</span></h3>
+<ul class="discos">
+<li class="revelar">
+  <button class="disco" type="button" data-id="2LBqCSwhJGcFQeTHMVGwy3" data-t="Die For You" data-a="The Weeknd" data-img="discos/2LBqCSwhJGcFQeTHMVGwy3.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2LBqCSwhJGcFQeTHMVGwy3.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Die For You</span>
+    <span class="artista">The Weeknd</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="1Q7EgiMOuwDcB0PJC6AzON" data-t="Best Part" data-a="Daniel Caesar, H.E.R." data-img="discos/1Q7EgiMOuwDcB0PJC6AzON.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/1Q7EgiMOuwDcB0PJC6AzON.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Best Part</span>
+    <span class="artista">Daniel Caesar, H.E.R.</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="33IHBjSXpamVSajAQ3wSER" data-t="Religiosa" data-a="Paloma Mami" data-img="discos/33IHBjSXpamVSajAQ3wSER.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/33IHBjSXpamVSajAQ3wSER.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Religiosa</span>
+    <span class="artista">Paloma Mami</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="66wkCYWlXzSTQAfnsPBptt" data-t="My Favorite Part" data-a="Mac Miller, Ariana Grande" data-img="discos/66wkCYWlXzSTQAfnsPBptt.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/66wkCYWlXzSTQAfnsPBptt.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">My Favorite Part</span>
+    <span class="artista">Mac Miller, Ariana Grande</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="7aSyG7cskkG3zhfO2JLxq3" data-t="Happiness" data-a="Rex Orange County" data-img="discos/7aSyG7cskkG3zhfO2JLxq3.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/7aSyG7cskkG3zhfO2JLxq3.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Happiness</span>
+    <span class="artista">Rex Orange County</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="7IVukH71OXfAu3KudrrizN" data-t="Japanese Denim" data-a="Daniel Caesar" data-img="discos/7IVukH71OXfAu3KudrrizN.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/7IVukH71OXfAu3KudrrizN.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Japanese Denim</span>
+    <span class="artista">Daniel Caesar</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="2uP6t2J5MEwhr9rDkAAzwh" data-t="Get You" data-a="Daniel Caesar, Kali Uchis" data-img="discos/2uP6t2J5MEwhr9rDkAAzwh.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2uP6t2J5MEwhr9rDkAAzwh.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Get You</span>
+    <span class="artista">Daniel Caesar, Kali Uchis</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="7ABWRukVQcXrIrDKDx5Gek" data-t="Only Ones Who Know" data-a="Arctic Monkeys" data-img="discos/7ABWRukVQcXrIrDKDx5Gek.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/7ABWRukVQcXrIrDKDx5Gek.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Only Ones Who Know</span>
+    <span class="artista">Arctic Monkeys</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="0VF7YLIxSQKyNiFL3X6MmN" data-t="Stargazing" data-a="The Neighbourhood" data-img="discos/0VF7YLIxSQKyNiFL3X6MmN.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/0VF7YLIxSQKyNiFL3X6MmN.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Stargazing</span>
+    <span class="artista">The Neighbourhood</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="2xql0pid3EUwW38AsywxhV" data-t="Reflections" data-a="The Neighbourhood" data-img="discos/2xql0pid3EUwW38AsywxhV.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2xql0pid3EUwW38AsywxhV.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Reflections</span>
+    <span class="artista">The Neighbourhood</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="6TA5aymvVrtiPVbuAwmPIc" data-t="Scary Love" data-a="The Neighbourhood" data-img="discos/6TA5aymvVrtiPVbuAwmPIc.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/6TA5aymvVrtiPVbuAwmPIc.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Scary Love</span>
+    <span class="artista">The Neighbourhood</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="7zwn1eykZtZ5LODrf7c0tS" data-t="You Get Me So High" data-a="The Neighbourhood" data-img="discos/7zwn1eykZtZ5LODrf7c0tS.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/7zwn1eykZtZ5LODrf7c0tS.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">You Get Me So High</span>
+    <span class="artista">The Neighbourhood</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="7IL8PSVwLOJxqYne6azxQv" data-t="Pretty Boy" data-a="The Neighbourhood" data-img="discos/7IL8PSVwLOJxqYne6azxQv.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/7IL8PSVwLOJxqYne6azxQv.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Pretty Boy</span>
+    <span class="artista">The Neighbourhood</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="2lpygKqzPFtItQ4ss3cgfb" data-t="Cinderella" data-a="Mac Miller, Ty Dolla $ign" data-img="discos/2lpygKqzPFtItQ4ss3cgfb.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2lpygKqzPFtItQ4ss3cgfb.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Cinderella</span>
+    <span class="artista">Mac Miller, Ty Dolla $ign</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="3rI7mfLo9KAMt967Pm2vwq" data-t="big city blues" data-a="Lil Peep, Cold Hart" data-img="discos/3rI7mfLo9KAMt967Pm2vwq.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/3rI7mfLo9KAMt967Pm2vwq.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">big city blues</span>
+    <span class="artista">Lil Peep, Cold Hart</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="60ynsPSSKe6O3sfwRnIBRf" data-t="Streets" data-a="Doja Cat" data-img="discos/60ynsPSSKe6O3sfwRnIBRf.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/60ynsPSSKe6O3sfwRnIBRf.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Streets</span>
+    <span class="artista">Doja Cat</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="3UoULw70kMsiVXxW0L3A33" data-t="pov" data-a="Ariana Grande" data-img="discos/3UoULw70kMsiVXxW0L3A33.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/3UoULw70kMsiVXxW0L3A33.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">pov</span>
+    <span class="artista">Ariana Grande</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="4vgU9MGJwhgBEtlO8mMN49" data-t="Like You Do" data-a="Joji" data-img="discos/4vgU9MGJwhgBEtlO8mMN49.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/4vgU9MGJwhgBEtlO8mMN49.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Like You Do</span>
+    <span class="artista">Joji</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="7gx3fwyhHjpLbuW236QYiT" data-t="tú me hiciste volar" data-a="Humbe" data-img="discos/7gx3fwyhHjpLbuW236QYiT.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/7gx3fwyhHjpLbuW236QYiT.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">tú me hiciste volar</span>
+    <span class="artista">Humbe</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="2lTm559tuIvatlT1u0JYG2" data-t="BAILE INoLVIDABLE" data-a="Bad Bunny" data-img="discos/2lTm559tuIvatlT1u0JYG2.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2lTm559tuIvatlT1u0JYG2.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">BAILE INoLVIDABLE</span>
+    <span class="artista">Bad Bunny</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="5WEF0icHWmAZBBMglBd599" data-t="WELTiTA" data-a="Bad Bunny, Chuwi" data-img="discos/5WEF0icHWmAZBBMglBd599.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/5WEF0icHWmAZBBMglBd599.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">WELTiTA</span>
+    <span class="artista">Bad Bunny, Chuwi</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="1OubIZ0ARYCUq5kceYUQiO" data-t="Congratulations" data-a="Mac Miller, Bilal" data-img="discos/1OubIZ0ARYCUq5kceYUQiO.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/1OubIZ0ARYCUq5kceYUQiO.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Congratulations</span>
+    <span class="artista">Mac Miller, Bilal</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="4Zsk8bKl9FIvaDPBO464BI" data-t="EME" data-a="Nsqk" data-img="discos/4Zsk8bKl9FIvaDPBO464BI.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/4Zsk8bKl9FIvaDPBO464BI.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">EME</span>
+    <span class="artista">Nsqk</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="760r2LXNtMaHDKMQ5wkXbi" data-t="Cien años" data-a="Pedro Infante" data-img="discos/760r2LXNtMaHDKMQ5wkXbi.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/760r2LXNtMaHDKMQ5wkXbi.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Cien años</span>
+    <span class="artista">Pedro Infante</span>
+  </button>
+</li>
+</ul>
+<aside id="pasarela-vaca" class="pasarela-vaca revelar" aria-label="Vaquita paseando entre las canciones">
+  <button id="pasarela-pista" class="pasarela-pista" type="button" aria-label="Toca la vaquita que pasea">
+    <span id="vaca-caminante" class="vaca-caminante">
+      <span class="vaca-cuerpo-wrap">
+        <span class="nota-flota" aria-hidden="true">♪</span>
+        <span class="nota-flota n2" aria-hidden="true">♫</span>
+        <svg class="vaca-cuerpo-svg" viewBox="0 0 84 62" aria-hidden="true">
+          <!-- Colita -->
+          <path d="M14 28 C7 29, 6 36, 10 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          <!-- Patas traseras y delanteras -->
+          <line class="vaca-pata-b" x1="22" y1="42" x2="21" y2="56" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <line class="vaca-pata-a" x1="29" y1="42" x2="30" y2="56" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <line class="vaca-pata-b" x1="46" y1="42" x2="45" y2="56" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <line class="vaca-pata-a" x1="53" y1="42" x2="54" y2="56" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <!-- Cuerpo -->
+          <rect x="14" y="21" width="44" height="24" rx="11" fill="var(--hoja)" stroke="currentColor" stroke-width="1.8"/>
+          <!-- Manchita amarilla en el lomo -->
+          <path d="M26 22 C33 22, 39 25, 37 32 C35 37, 27 36, 25 31 C23 26, 24 23, 26 22 Z" fill="var(--amarillo)" fill-opacity=".46"/>
+          <circle cx="46" cy="34" r="3.6" fill="var(--amarillo)" fill-opacity=".35"/>
+          <!-- Cuernito y oreja -->
+          <path d="M58 18 C59 13, 62 11, 64 13 C63 16, 62 18, 61 19" fill="var(--amarillo)" fill-opacity=".35" stroke="var(--amarillo)" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M54 22 C49 20, 48 25, 52 27" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <!-- Cabeza -->
+          <rect x="53" y="17" width="19" height="17" rx="7" fill="var(--hoja)" stroke="currentColor" stroke-width="1.8"/>
+          <!-- Hocico -->
+          <rect x="64" y="24" width="13" height="11" rx="5.5" fill="var(--hoja-sutil)" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="64" cy="23" r="1.5" fill="currentColor"/>
+          <circle cx="71" cy="29" r="1.2" fill="var(--amarillo)"/>
+        </svg>
+      </span>
+    </span>
+  </button>
+  <div class="pasarela-pie">
+    <span id="pasarela-texto">Una vaquita pasea entre Lado A y Lado B…</span>
+    <span class="pasarela-tag">Tócala</span>
+  </div>
+</aside>
+<h3 class="revelar"><span class="lado-etiqueta">Lado B · 8 instrumentales</span><span>Solo música</span></h3>
+<p class="revelar">A mí, todo lo que lleva piano o suena acústico me recuerda a ti. Son canciones que me dan paz, pero que también me hacen sentir algo, con sus altos y sus bajos.</p>
+<ul class="discos">
+<li class="revelar">
+  <button class="disco especial" type="button" data-id="1AvuBt1hrjsHeBxFX91Rn6" data-t="in the pool" data-a="Kensuke Ushio · Chainsaw Man" data-img="discos/1AvuBt1hrjsHeBxFX91Rn6.jpg">
+    <span class="disco-insignia">★ Especial</span>
+    <span class="plato">
+      <span class="vinilo"><img src="discos/1AvuBt1hrjsHeBxFX91Rn6.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">in the pool</span>
+    <span class="artista">Kensuke Ushio · Chainsaw Man</span>
+    <span class="nota">Con esta lloré porque me recuerda a ti.</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="3gFQOMoUwlR6aUZj81gCzu" data-t="One Summer's Day" data-a="Joe Hisaishi" data-img="discos/3gFQOMoUwlR6aUZj81gCzu.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/3gFQOMoUwlR6aUZj81gCzu.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">One Summer's Day</span>
+    <span class="artista">Joe Hisaishi</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="2agBDIr9MYDUducQPC1sFU" data-t="River Flows In You" data-a="Yiruma" data-img="discos/2agBDIr9MYDUducQPC1sFU.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2agBDIr9MYDUducQPC1sFU.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">River Flows In You</span>
+    <span class="artista">Yiruma</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="5NGtFXVpXSvwunEIGeviY3" data-t="Gymnopédie No. 1" data-a="Erik Satie" data-img="discos/5NGtFXVpXSvwunEIGeviY3.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/5NGtFXVpXSvwunEIGeviY3.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Gymnopédie No. 1</span>
+    <span class="artista">Erik Satie</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="2slUpeAK7zw0oBCnne6kZE" data-t="National Park" data-a="Pokémon HeartGold · piano de Michael Tai" data-img="discos/2slUpeAK7zw0oBCnne6kZE.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/2slUpeAK7zw0oBCnne6kZE.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">National Park</span>
+    <span class="artista">Pokémon HeartGold · piano de Michael Tai</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="3cIKojC2JBVIno9b35MJWn" data-t="Merry-Go-Round of Life" data-a="Joe Hisaishi" data-img="discos/3cIKojC2JBVIno9b35MJWn.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/3cIKojC2JBVIno9b35MJWn.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Merry-Go-Round of Life</span>
+    <span class="artista">Joe Hisaishi</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="716HpbfSkMkU7TwQsJlhHT" data-t="Sweden" data-a="C418 · Minecraft" data-img="discos/716HpbfSkMkU7TwQsJlhHT.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/716HpbfSkMkU7TwQsJlhHT.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Sweden</span>
+    <span class="artista">C418 · Minecraft</span>
+  </button>
+</li>
+<li class="revelar">
+  <button class="disco" type="button" data-id="1MLZMrjfwiT5ll5vjIwwU7" data-t="Wet Hands" data-a="C418 · Minecraft" data-img="discos/1MLZMrjfwiT5ll5vjIwwU7.jpg">
+    <span class="plato">
+      <span class="vinilo"><img src="discos/1MLZMrjfwiT5ll5vjIwwU7.jpg" alt="" loading="lazy" decoding="async"><span class="eje"></span><span class="brillo"></span></span>
+      <span class="brazo" aria-hidden="true"></span>
+    </span>
+    <span class="cancion">Wet Hands</span>
+    <span class="artista">C418 · Minecraft</span>
+  </button>
+</li>
+</ul>
+<h3 class="revelar"><span class="lado-etiqueta">Edición completa · Spotify</span><span>Nuestra playlist</span></h3>
+<p class="revelar">Y esta es la playlist que hicimos desde el inicio de nuestra relación.</p>
+<div class="playlist revelar"><iframe title="Nuestra playlist" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/playlist/4xQu2BdPOOmOeAyZnjw7hY?utm_source=generator&amp;theme=0"></iframe></div>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-5"><span class="pag-dir">← Anterior</span><span class="pag-nombre">V · Mis errores</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="cap-7"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">VII · Lo que viene</span></button>
+</nav>
+  </section>
+  <section id="cap-7" class="pliego capitulo cap-7" data-titulo="Lo que viene" data-folio="CAPÍTULO VII">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Capítulo</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">VII</span>
+      </div>
+      <h2 class="revelar">Lo que viene</h2>
+      <p class="apertura-sub revelar">Unos tacos, un día normal y conocer tu Barcelona</p>
+    </header>
+    <div class="texto">
+<p class="revelar capitular">Mami, este capítulo es sobre todo lo que todavía no hemos vivido. Nunca nos hemos visto en persona, y aun así he pensado tanto en cómo sería estar contigo que hay cosas que casi puedo ver. No sé cuándo vayan a pasar, pero quiero contártelas.</p>
+<h3 class="revelar"><span>Lo primero: unos tacos</span></h3>
+<p class="revelar">Después de abrazarte muchísimo tiempo y de besarte, yo creo que lo primero que podríamos hacer, fácilmente, es ir a comer tacos. La mera verdad, es lo primerito que me encantaría enseñarte.</p>
+<p class="revelar">Puede sonar muy sencillo, pero es algo de aquí, de donde yo soy, y quiero compartirlo contigo. Tenerte enfrente, ya no en una pantalla, y verte probarlos.</p>
+<p class="revelar">Y de ahí, seguir enseñándote México. Mis costumbres, mis comidas, mi casa, a mis papás y a mi familia. Que conozcas el lugar desde donde te he estado queriendo todos estos años.</p>
+<h3 class="revelar"><span>Un día cualquiera contigo</span></h3>
+<p class="revelar">Cuando me imagino viviendo contigo, no me imagino nada complicado. Me imagino levantándome y que tú estés ahí. Que estés cocinando y yo escuchando tus canciones. Verte en pijama, o con una playera enorme, andando por la casa.</p>
+<p class="revelar">Es algo que siempre he soñado y que siempre he pensado junto a ti. Son cosas bien pequeñas, pero para mí son la vida misma. Me encanta pensarlas y me encantaría poder vivirlas. No necesito que pase nada extraordinario: <mark class="subrayado">me basta un día normal, si es contigo</mark>.</p>
+<figure id="postal-ventana" class="postal-caja postal-ventana revelar" aria-label="Postal animada de una ventana tranquila al amanecer">
+  <div id="escena-ventana" class="postal-escena" role="button" tabindex="0" aria-label="Tocar la ventana para ver el amanecer">
+    <svg class="postal-svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="cielo-noche" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#08130e"/>
+          <stop offset="100%" stop-color="#142b21"/>
+        </linearGradient>
+        <linearGradient id="cielo-amanecer" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#223e31"/>
+          <stop offset="48%" stop-color="#8b7a38"/>
+          <stop offset="84%" stop-color="#f4cf57"/>
+          <stop offset="100%" stop-color="#fce69d"/>
+        </linearGradient>
+        <linearGradient id="haz-sol" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fce69d" stop-opacity=".34"/>
+          <stop offset="100%" stop-color="#f4cf57" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="clip-ventana">
+          <rect x="116" y="28" width="248" height="170" rx="2"/>
+        </clipPath>
+      </defs>
+
+      <!-- Pared interior tranquila -->
+      <rect width="480" height="270" fill="#101f18"/>
+      <rect x="108" y="20" width="264" height="184" rx="3" fill="#1b3025" stroke="rgba(244,207,87,.24)" stroke-width="1"/>
+
+      <!-- Cielo exterior dentro de la ventana -->
+      <g clip-path="url(#clip-ventana)">
+        <rect x="116" y="28" width="248" height="170" fill="url(#cielo-noche)"/>
+        <rect class="vent-cielo-dia" x="116" y="28" width="248" height="170" fill="url(#cielo-amanecer)"/>
+
+        <!-- Noche: estrellitas y luna -->
+        <g class="vent-noche-astro">
+          <circle class="estrella-suave" cx="154" cy="58" r="1.4" fill="#fce69d"/>
+          <circle class="estrella-suave e2" cx="212" cy="46" r="1.2" fill="#f2ece1"/>
+          <circle class="estrella-suave e3" cx="288" cy="64" r="1.5" fill="#fce69d"/>
+          <circle class="estrella-suave" cx="332" cy="50" r="1.1" fill="#f2ece1"/>
+          <path d="M314 78 A12 12 0 1 1 300 62 A9.5 9.5 0 1 0 314 78 Z" fill="#fce69d" fill-opacity=".85"/>
+        </g>
+
+        <!-- Amanecer: sol suave subiendo -->
+        <g class="vent-sol">
+          <circle cx="240" cy="166" r="36" fill="#fce69d" fill-opacity=".28"/>
+          <circle cx="240" cy="166" r="20" fill="#fff3c4" fill-opacity=".92"/>
+        </g>
+
+        <!-- Horizonte tranquilo de tejados -->
+        <path d="M116 176 L152 162 L188 174 L224 168 L266 172 L308 158 L364 174 L364 198 L116 198 Z" fill="#13251c"/>
+      </g>
+
+      <!-- Cruz de la ventana -->
+      <line x1="240" y1="28" x2="240" y2="198" stroke="#1b3025" stroke-width="5"/>
+      <line x1="116" y1="118" x2="364" y2="118" stroke="#1b3025" stroke-width="4"/>
+
+      <!-- Cortinas suaves a los costados -->
+      <path d="M96 18 H134 C132 76, 126 142, 118 206 H96 Z" fill="#162920" stroke="rgba(242,236,225,.08)" stroke-width="1"/>
+      <path d="M384 18 H346 C348 76, 354 142, 362 206 H384 Z" fill="#162920" stroke="rgba(242,236,225,.08)" stroke-width="1"/>
+
+      <!-- Rayos de sol diagonales entrando a la habitación -->
+      <g class="vent-rayos">
+        <polygon points="116,118 240,118 330,270 176,270" fill="url(#haz-sol)"/>
+        <polygon points="240,118 364,118 460,270 318,270" fill="url(#haz-sol)"/>
+        <circle class="vent-mota" cx="212" cy="166" r="1.8" fill="#fce69d"/>
+        <circle class="vent-mota m2" cx="268" cy="182" r="1.5" fill="#fce69d"/>
+        <circle class="vent-mota m3" cx="236" cy="212" r="1.7" fill="#fce69d"/>
+      </g>
+
+      <!-- Repisa de madera -->
+      <rect x="92" y="198" width="296" height="12" rx="2" fill="#2b3d33" stroke="rgba(244,207,87,.22)" stroke-width="1"/>
+
+      <!-- Macetita izquierda -->
+      <path d="M138 198 L142 182 H160 L164 198 Z" fill="#3a4e42"/>
+      <path d="M151 182 C145 174, 141 169, 145 166 C149 169, 151 175, 151 182 Z" fill="#5b9a68"/>
+      <path d="M151 182 C157 173, 162 169, 159 165 C154 168, 151 175, 151 182 Z" fill="#6eb07a"/>
+
+      <!-- Taza calientita derecha con vapor -->
+      <path class="vent-vapor" d="M320 174 Q316 166 321 158" fill="none" stroke="#fce69d" stroke-width="1.3" stroke-linecap="round"/>
+      <path class="vent-vapor v2" d="M328 174 Q332 165 327 156" fill="none" stroke="#fce69d" stroke-width="1.2" stroke-linecap="round"/>
+      <rect x="312" y="180" width="22" height="18" rx="3" fill="#f2ece1" fill-opacity=".86"/>
+      <path d="M334 184 C341 184, 341 194, 334 194" fill="none" stroke="#f2ece1" stroke-opacity=".86" stroke-width="2"/>
+    </svg>
+  </div>
+  <figcaption class="postal-pie">
+    <p id="ventana-caption" class="postal-caption">Toca la ventana para ver amanecer</p>
+    <button id="ventana-btn" class="postal-btn" type="button">Ver amanecer</button>
+  </figcaption>
+</figure>
+<p class="revelar">A mí me da paz estar en videollamada contigo aunque cada quien esté en lo suyo. Imagínate eso mismo, pero pudiendo voltear y tenerte a un lado. Escuchar tu risa en el mismo cuarto. Que me digas “Dilly” y no sea a través de una bocina. Ver tus ojos de cerca. Acostarnos de verdad, abrazarte, que me hagas piojito o yo a ti, darte besitos y quedarnos dormidos sin necesidad de dejar ninguna llamada prendida.</p>
+<h3 class="revelar"><span>Conocer tu mundo</span></h3>
+<p class="revelar">Así como quiero enseñarte lo mío, me encantaría conocer lo tuyo. Toda tu cultura. Estar en Barcelona un mes, más de un mes, años, no sé. Tratar de conocer todo Barcelona; de hecho, cuando no estuviste estuve aprendiendo catalán por ti, porque siempre quise saberlo pero nunca sabía dónde aprender.</p>
+<p class="revelar">Una vez te acompañé a la playa por videollamada, escuchando el mar y tu voz. Me gustaría que la próxima vez no sea desde una pantalla, sino caminando a tu lado.</p>
+<p class="revelar">Quiero conocer los lugares donde has estado, lo que comes, las cosas que para ti son de todos los días. Porque todo eso también es parte de ti.</p>
+<h3 class="revelar"><span>Lo que soñamos los dos</span></h3>
+<p class="revelar">Nuestro plan, básicamente, es vivir juntos toda una vida. Formar una familia. Tener nuestra casa. Viajar. Y poder vivir en otro país, que a lo mejor no sea ni México ni España, a lo mejor otro.</p>
+<p class="revelar">No importa cuál sea. Lo que importa es que en todos esos planes estás tú, y que son planes de los dos. <em>T'estimo amb tota la meva ànima.</em></p>
+<h3 class="revelar"><span>Lo que quiero que sepas</span></h3>
+<p class="revelar">Aunque hoy no estemos hablando, quiero que sepas que te voy a ir a ver. Me encantaría poder ahorrar mucho dinero para irte a ver. Es complicado todo eso, yo lo sé, pero es algo que quiero: verte, hablarte, compartir contigo todos esos momentos que nunca pudimos tener porque no estábamos juntos.</p>
+<p class="revelar">Y quiero que sepas que siempre te he amado, y que <mark class="subrayado">siempre he querido que seas tú, en toda mi vida</mark>.</p>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-6"><span class="pag-dir">← Anterior</span><span class="pag-nombre">VI · Nuestras canciones</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="ultima"><span class="pag-dir">Siguiente →</span><span class="pag-nombre">Última página</span></button>
+</nav>
+  </section>
+
+  <section id="ultima" class="pliego capitulo ultima" data-titulo="Última página" data-folio="FINAL">
+    <header class="apertura">
+      <div class="apertura-meta revelar">
+        <span class="eyebrow">Para terminar</span>
+        <span class="apertura-linea" aria-hidden="true"></span>
+        <span class="apertura-romano">∞</span>
+      </div>
+      <h2 class="revelar">Última página</h2>
+      <p class="apertura-sub revelar">El libro que te prometí desde el inicio</p>
+    </header>
+    <div class="texto">
+<p class="revelar capitular">Mami, este libro te lo prometí desde que empezamos. Y para mí es muy importante hacerlo ahora, porque así puedo demostrarte todo el amor que tengo adentro, el que he seguido teniendo todos estos años, y que todavía tengo más para dar.</p>
+<p class="revelar">Tú y yo hemos generado una conexión, un confort que no sé ni cómo llamar. A veces me pregunto cómo le hacen los papás para durar tantos años juntos, pero creo que en realidad es muy fácil: es dar el mayor amor posible y estar con la persona correcta. Eso lo hace todo más sencillo.</p>
+<p class="revelar">Es como tener a alguien tan cercano como tu mamá o tu hermano, alguien con quien sabes que puedes estar, pero de una manera mucho más simbólica, con mucho más amor y mucha más conexión. Eso es una pareja. La vida es complicada, y el simple hecho de estar con tu pareja hace que todo sea mejor, más bonito y más sencillo.</p>
+<p class="revelar">Enamorarse es una cosa tan absurda, pero tan bonita. Tan sentimental, tan emocional. Te explota toda la cabeza, y sientes cosas en el cuerpo que son muy complicadas de explicar, pero las sientes. Sé que ha sido complicado estar tantos años sin vernos y es de las cosas que siempre pienso y me da mucho sentimiento, pero realmente quiero esto, “nosotros”; siempre es lo que he soñado y no quiero que acabe...</p>
+<p class="revelar">Eso eres tú para mí: no saber ni cómo explicar cuánto te amo, porque no hay palabras para eso. Solamente lo siento, y me encanta sentirlo y expresarlo. Ya no es algo que nada más esté pensando, viene del corazón. Es sentir los latidos y decirte que te estoy amando con todas mis fuerzas, y que <mark class="subrayado">todo este bombeo de sangre es por ti</mark>.</p>
+<p class="revelar">Lo único que quiero es no perderte. Sabes que todo está bien entre nosotros y si hay algo, que me lo digas; llevamos mucho tiempo y lo que más me importa eres tú. No me importa lo que pasó o no, solo quiero saber que estás bien y saber qué pasó y qué pasará. Te amo con toda mi alma, mami.</p>
+<div class="cierre revelar">
+  <p class="firma grande">Te amo, mami.</p>
+  <p class="quien">— Dilly</p>
+</div>
+      <div class="contador revelar">
+        <p class="desde-cuando">Desde el 17 de febrero de 2021</p>
+        <p class="dias"><span data-desde="2021-02-17">0</span> días</p>
+        <p class="tiempo-detalle"></p>
+      </div>
+
+      <div class="vaquita-colofon revelar">
+        <button id="vaquita-btn" class="vaquita-btn" type="button" aria-label="Toca la vaquita para leer una nota secreta">
+          <svg class="vaquita-svg" viewBox="0 0 96 80" aria-hidden="true">
+  <path d="M29 30 C16 25, 11 32, 16 38 C20 41, 27 39, 30 35" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M67 30 C80 25, 85 32, 80 38 C76 41, 69 39, 66 35" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 23 C31 17, 29 12, 33 11 C35 15, 38 18, 41 20" fill="var(--amarillo)" fill-opacity=".28" stroke="var(--amarillo)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61 23 C65 17, 67 12, 63 11 C61 15, 58 18, 55 20" fill="var(--amarillo)" fill-opacity=".28" stroke="var(--amarillo)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 34 C30 21, 38 18, 48 18 C58 18, 66 21, 66 34 C66 43, 64 49, 61 53 L35 53 C32 49, 30 43, 30 34 Z" fill="var(--hoja)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M31 32 C31 23, 38 19, 46 20 C44 26, 46 31, 41 34 C36 36, 32 35, 31 32 Z" fill="var(--amarillo)" fill-opacity=".42"/>
+  <g class="ojo-normal"><circle cx="39" cy="39" r="2.2" fill="currentColor"/><circle cx="57" cy="39" r="2.2" fill="currentColor"/></g>
+  <g class="ojo-feliz" fill="none" stroke="var(--amarillo)" stroke-width="2" stroke-linecap="round"><path d="M35.5 40 Q39 36 42.5 40"/><path d="M53.5 40 Q57 36 60.5 40"/></g>
+  <rect x="27" y="47" width="42" height="23" rx="11.5" fill="var(--hoja-sutil)" stroke="currentColor" stroke-width="1.8"/>
+  <ellipse cx="40" cy="56" rx="2.5" ry="1.7" transform="rotate(-16 40 56)" fill="var(--amarillo)"/>
+  <ellipse cx="56" cy="56" rx="2.5" ry="1.7" transform="rotate(16 56 56)" fill="var(--amarillo)"/>
+  <path d="M44 63 Q48 66 52 63" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+          <span class="vaquita-chispas" aria-hidden="true"></span>
+        </button>
+        <p id="vaquita-pista" class="vaquita-pista">Toca la vaquita</p>
+        <p id="vaquita-nota" class="vaquita-nota" aria-live="polite"></p>
+      </div>
+
+      <aside class="secretos-caja revelar" aria-label="Detalles ocultos del libro">
+        <div class="secretos-resumen">
+          <span class="secretos-titulo">Detalles escondidos · <strong data-secretos-conteo>0 / 10</strong></span>
+          <div id="secretos-puntos" class="secretos-puntos" aria-hidden="true"></div>
+          <button id="secretos-pistas-btn" class="secretos-pistas-btn" type="button">Ver pistas</button>
+        </div>
+        <ul id="secretos-lista" class="secretos-lista" hidden></ul>
+        <p id="secretos-premio" class="secretos-premio" hidden>Encontraste cada detalle escondido en el libro. Gracias por leerme con tanto cariño, mami.</p>
+      </aside>
+    </div>
+<nav class="paginacion" aria-label="Navegación entre capítulos">
+  <button class="pag-btn prev" type="button" data-ir="cap-7"><span class="pag-dir">← Anterior</span><span class="pag-nombre">VII · Lo que viene</span></button>
+  <button class="pag-indice" type="button" data-ir="indice">Índice</button>
+  <button class="pag-btn next" type="button" data-ir="dedicatoria"><span class="pag-dir">Releer →</span><span class="pag-nombre">Desde el inicio</span></button>
+</nav>
+  </section>
+
+</main>
+
+<div class="hoja" id="hoja" hidden>
+  <div class="hoja-fondo" data-cerrar-hoja></div>
+  <div class="hoja-panel" role="dialog" aria-modal="true" aria-label="Índice del libro">
+    <header class="hoja-cabeza">
+      <p class="hoja-titulo">Una semana bastó</p>
+      <button class="hoja-cerrar" type="button" data-cerrar-hoja aria-label="Cerrar el índice">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <ol>
+      <li><button type="button" data-ir="dedicatoria"><span class="num">♡</span>Para ti</button></li>
+      <li><button type="button" data-ir="indice"><span class="num">§</span>Índice</button></li>
+      <li><button type="button" data-ir="cap-1"><span class="num">I</span>Cómo empezó todo</button></li>
+      <li><button type="button" data-ir="cap-2"><span class="num">II</span>Lo que amo de ti</button></li>
+      <li><button type="button" data-ir="cap-3"><span class="num">III</span>Nuestros momentos</button></li>
+      <li><button type="button" data-ir="cap-4"><span class="num">IV</span>Amarnos a distancia</button></li>
+      <li><button type="button" data-ir="cap-5"><span class="num">V</span>Mis errores</button></li>
+      <li><button type="button" data-ir="cap-6"><span class="num">VI</span>Nuestras canciones</button></li>
+      <li><button type="button" data-ir="cap-7"><span class="num">VII</span>Lo que viene</button></li>
+      <li><button type="button" data-ir="ultima"><span class="num">∞</span>Última página</button></li>
+    </ol>
+    <div class="hoja-secretos">
+      <span>Detalles escondidos</span>
+      <strong data-secretos-conteo>0 / 10</strong>
+    </div>
+    <div class="hoja-pie">
+      <div class="temas" role="group" aria-label="Colores de la página">
+        <button type="button" data-tema="noche">Noche</button>
+        <button type="button" data-tema="dia">Día</button>
+      </div>
+      <button class="volver-portada" type="button">Volver a la portada</button>
+    </div>
+  </div>
+</div>
+
+<div class="tocadiscos" hidden>
+  <div class="tocadiscos-cabeza">
+    <span class="mini-vinilo"><img alt=""></span>
+    <span class="tocadiscos-texto"><span class="t"></span><span class="a"></span></span>
+    <button class="cerrar-musica" type="button" aria-label="Cerrar la música">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="marco"></div>
+</div>
+
+<div class="visor" hidden><img alt=""></div>
+
+<script src="libro.js"></script>
+</body>
+</html>
